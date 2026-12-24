@@ -1,0 +1,21 @@
+
+Python is a simple, easy-to-read, and powerful programming language. It is widely used in web development, data science, artificial intelligence (AI), machine learning, automation, and RAG systems.
+
+Python was created by Guido van Rossum and first released in 1991.
+
+Why Python?
+Easy to learn
+Simple syntax
+Large community support
+Thousands of useful libraries
+Popular for AI and Machine Learning
+
+Data Types in Python
+
+Data types define what kind of data a variable stores.
+
+Data Type         Example      Description
+String (str)      "Hello"      Text data
+Integer (int)     10           Whole numbers
+Float (float)     3.14         Decimal numbers
+Boolean (bool)    True         True or False
